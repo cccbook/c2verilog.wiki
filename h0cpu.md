@@ -1,5 +1,38 @@
 # H0 處理器
 
+## H0 組合語言
+
+```
+// .set  s = t1  
+@t1
+D=M
+@s
+M=D
+// .seti t1 = 1  
+@1
+D=A
+@t1
+M=D
+// .op   t4 = t2 <= t3  
+@t2
+D=M
+@t3
+D=D<=M
+@t4
+M=D
+// .ifnot t4 goto L2  
+@t4
+D=M
+@L2
+D;JEQ
+// .puti s  
+@s
+D=M
+@0
+swi
+```
+
+
 ## 基本 ALU 運算
 
 ```c
@@ -36,7 +69,7 @@ int alu(int16_t c, int16_t A, int16_t D, int16_t AM) {
 
 ## 延伸 ALU 運算
 
-```
+```c
 int aluExt(int16_t c, int16_t A, int16_t D, int16_t AM) {
   int16_t out = 0;
   switch (c) {
@@ -61,6 +94,8 @@ int aluExt(int16_t c, int16_t A, int16_t D, int16_t AM) {
   return out;
 }
 ```
+
+
 
 ## 進階閱讀
 
