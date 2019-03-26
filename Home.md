@@ -15,8 +15,11 @@
 [ma0](ma0)  | 巨集處理器 (Macro Processor)   | C
 [as0](as0)  | 組譯器 (Assembler)            | C
 [vm0](vm0)  | 虛擬機 (Virtual Machine)      | C
+[os0](os0)  | 作業系統 (Operating System)   | C
 [hm0](hm0)  | 硬體電腦 (CPU + Computer)     | Verilog
 
+另外，相較於 nand2tetris 課程的『Java 版工具鏈』，我們的 C 語言工具鏈主要採用『命令列』執行方式，雖然沒有視窗介面，但是比較方便習慣 gcc 的讀者學習。
 
+我們透過『延伸 HackCPU 指令集，並加入軟硬體中斷的方式支援作業系統功能』，然後在虛擬機上串接 printf 的輸出入，讓使用者可以輕易地在Windows/Linux/Mac 等桌上型電腦環境中執行這些工具進行實驗並觀察其結果，然後就能直接透過原始碼學會整台電腦的軟硬體設計方式。
 
 
