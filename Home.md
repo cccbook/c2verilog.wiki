@@ -6,7 +6,17 @@
 
 為了讓同學們更容易吸收，我決定改掉 nand2tetris 的軟體部分，以 C 語言實作一個具體而微的 C0 語言編譯器，組譯器與虛擬機等軟體，然後再串接以 Verilog 實作的 HackCPU 硬體，形成一個以『 C+Verilog 』串接的軟硬體實作架構，於是我創建了本專案。
 
-在本專案中，我們實作了 [hm0](hm0) 電腦 (Verilog), [cc0](cc0) (Compiler), [as0](as0) (Assembler), [ma0](ma0) (Macro Processor), [vm0](vm0) (Virtual Machine) 等程式，並透過串接的方式，形成一套完整的軟硬體工具鏈。
+在本專案中，我們實作了以下程式，並透過串接的方式，形成一套完整的軟硬體工具鏈。
+
+程式         | 說明                          | 語言
+------------|------------------------------|-------------
+[cc0](cc0)  | 編譯器 (Compiler)             | C
+[ir0](ir0)  | 中間碼解譯器 (Interpreter)     | C
+[ma0](ma0)  | 巨集處理器 (Macro Processor)   | C
+[as0](as0)  | 組譯器 (Assembler)            | C
+[vm0](vm0)  | 虛擬機 (Virtual Machine)      | C
+[hm0](hm0)  | 硬體電腦 (CPU + Computer)     | Verilog
+
 
 
 
