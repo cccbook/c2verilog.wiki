@@ -1,4 +1,4 @@
-# 從 C 到 Verilog
+# c2verilog -- 從軟體到硬體的具體而微設計
 
 [c2verilog 專案](https://github.com/cccbook/c2verilog) 是一個『具體而微的電腦軟硬體系統』，目的在展示一台完整電腦的設計原理。
 
