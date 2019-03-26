@@ -1,4 +1,4 @@
-# 從 C 到 Verilog
+# c2verilog 軟硬體設計
 
 ## 原理
 * [高階語言 - C0](c0)
