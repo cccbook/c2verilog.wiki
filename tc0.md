@@ -1,52 +1,50 @@
 # 工具鏈 -- tc0
 
-# Hack Tool Chain
-
 ```
-user@DESKTOP-96FRN6B MSYS /d/ccc/book/sp/code/c2hack/src
+
 $ make
 gcc -std=c99 -O0 c0c.c lexer.c compiler.c ir.c irvm.c ir2m0.c map.c util.c -o ../bin/c0c
 gcc -std=c99 -O0 asm.c map.c util.c strTable.c -o ../bin/asm
 gcc -std=c99 -O0 vm.c util.c -o ../bin/vm
 gcc -std=c99 -O0 macro.c map.c util.c -o ../bin/macro
 
-user@DESKTOP-96FRN6B MSYS /d/ccc/book/sp/code/c2hack/src
+
 $ make m0run file=../test/m0/sum1
 ../bin/macro ../test/m0/sum1
 ../bin/asm ../test/m0/sum1
 ../bin/vm  ../test/m0/sum1.o0
 55
 
-user@DESKTOP-96FRN6B MSYS /d/ccc/book/sp/code/c2hack/src
+
 $ make clean
 rm -f ../bin/*.o ../bin/*.exe
 
-user@DESKTOP-96FRN6B MSYS /d/ccc/book/sp/code/c2hack/src
+
 $ make
 gcc -std=c99 -O0 c0c.c lexer.c compiler.c ir.c irvm.c map.c util.c hack.c -o ../bin/c0c
 gcc -std=c99 -O0 asm.c map.c util.c strTable.c -o ../bin/asm
 gcc -std=c99 -O0 vm.c util.c -o ../bin/vm
 gcc -std=c99 -O0 macro.c map.c util.c -o ../bin/macro
 
-user@DESKTOP-96FRN6B MSYS /d/ccc/book/sp/code/c2hack/src
+
 $ make as0run file=../test/as0/macro/sumMacro
 ../bin/macro ../test/as0/macro/sumMacro
 ../bin/asm ../test/as0/macro/sumMacro
 ../bin/vm  ../test/as0/macro/sumMacro.bin
 sum=55
 
-user@DESKTOP-96FRN6B MSYS /d/ccc/book/sp/code/c2hack/src
+
 $ make
 gcc -std=c99 -O0 c0c.c lexer.c compiler.c ir.c irvm.c map.c util.c hack.c -o ../bin/c0c
 gcc -std=c99 -O0 asm.c map.c util.c strTable.c -o ../bin/asm
 gcc -std=c99 -O0 vm.c util.c -o ../bin/vm
 gcc -std=c99 -O0 macro.c map.c util.c -o ../bin/macro
 
-user@DESKTOP-96FRN6B MSYS /d/ccc/book/sp/code/c2hack/src
+
 $ make c0run file=../test/c0/sum.c0
 ../bin/c0c ../test/c0/sum.c0 -run
 
-user@DESKTOP-96FRN6B MSYS /d/ccc/book/sp/code/c2hack/src
+
 $ make c0run file=../test/c0/sum
 ../bin/c0c ../test/c0/sum -run
 // t1 = 0
