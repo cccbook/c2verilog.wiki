@@ -5,7 +5,7 @@
 說明                        | 實作語言  | 版本
 ----------------------------|----------|---------------
 編譯器 (Compiler)           | C         | [cc0](cc0)
-中間碼解譯器 (Interpreter)   | C        | [ir0](ir0)
+中間碼解譯器 (IR Interpreter) | C        | [ir0](ir0)
 巨集處理器 (Macro Processor) | C        | [ma0](ma0)
 組譯器 (Assembler)           | C       | [as0](as0)
 虛擬機 (Virtual Machine)     | C       | [vm0](vm0) 
