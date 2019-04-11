@@ -1,4 +1,4 @@
-# 工具鏈 -- tc0
+# 工具鏈 -- tc
 
 ```
 user@DESKTOP-96FRN6B MSYS /d/ccc/book/c2verilog/src
