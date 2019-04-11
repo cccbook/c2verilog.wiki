@@ -13,6 +13,8 @@ $ make cRun file=sum
 
 ## 輸入檔
 
+* https://github.com/cccbook/c2verilog/blob/master/test/c/sum.cx
+
 ```c
 
 s=0;
@@ -25,6 +27,8 @@ asm(".puti s");
 ```
 
 ## 輸出檔
+
+* https://github.com/cccbook/c2verilog/blob/master/test/c/sum.mx
 
 ```
 .setc t1 = 0
