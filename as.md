@@ -11,8 +11,9 @@ sum=55
 
 ```
 
-
 ## 輸入檔
+
+* https://github.com/cccbook/c2verilog/blob/master/test/m/sum.sx
 
 ```
 // =========== iFile: ../test/c/sum.mx ==============
@@ -117,7 +118,7 @@ swi
 
 ## 輸出檔
 
-是二進位，請在 Visual Studio Code 中安裝 hexdump for VSCode ，然後在該檔案 (例如 sum.ox) 上按滑鼠右鍵選 Show Hexdump 檢視之：
+請先執行上述的 `make sRun file=sum` 指令後會產生出來，該檔是二進位，請在 Visual Studio Code 中安裝 hexdump for VSCode ，然後在該檔案 (例如 sum.ox) 上按滑鼠右鍵選 Show Hexdump 檢視之：
 
 ```
   Offset: 00 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 0E 0F 	
