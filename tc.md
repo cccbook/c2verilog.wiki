@@ -19,16 +19,5 @@ $ make cRun file=sum
 ../bin/as3 ../test/c/sum
 ../bin/vm3 ../test/c/sum.ox
 55
-user@DESKTOP-96FRN6B MSYS /d/ccc/book/c2verilog/src
-$ make mRun file=sum
-../bin/ma2 ../test/m/sum.mx -o ../test/m/sum.sx
-../bin/as3 ../test/m/sum
-../bin/vm3 ../test/m/sum.ox
-sum=55
-user@DESKTOP-96FRN6B MSYS /d/ccc/book/c2verilog/src
-$ make sRun file=sum
-../bin/as3 ../test/m/sum
-../bin/vm3 ../test/m/sum.ox
-sum=55
 
 ```
