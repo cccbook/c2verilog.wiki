@@ -2,6 +2,8 @@
 
 ## os01 -- 時間中斷
 
+* https://github.com/cccbook/c2verilog/blob/master/src/os/01/os01.mx
+
 ```
 user@DESKTOP-96FRN6B MSYS /d/ccc/book/c2verilog/src
 $ make os01
@@ -21,6 +23,8 @@ make: *** [Makefile:80: os01] Interrupt
 ```
 
 ## os02 -- 區分模組
+
+* https://github.com/cccbook/c2verilog/tree/master/src/os/02
 
 ```
 user@DESKTOP-96FRN6B MSYS /d/ccc/book/c2verilog/src
