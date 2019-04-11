@@ -14,6 +14,8 @@ sum=55
 
 ## 輸入檔
 
+* https://github.com/cccbook/c2verilog/blob/master/test/c/sum.mx
+
 ```
 @main  
 0;JMP  
@@ -47,6 +49,8 @@ sum=55
 ```
 
 ## 輸出檔
+
+* https://github.com/cccbook/c2verilog/blob/master/test/c/sum.sx
 
 ```
 // =========== iFile: ../test/m/sum.mx ==============
